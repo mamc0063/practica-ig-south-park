@@ -1,0 +1,8 @@
+[requires]
+freeglut/3.4.0
+opengl/system
+opengl-registry/cci.20220929
+
+[generators]
+CMakeDeps
+CMakeToolchain

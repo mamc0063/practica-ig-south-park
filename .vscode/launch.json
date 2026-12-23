@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Compilar y ejecutar pr2b",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}\\build\\pr2b.exe",
+      "cwd": "${workspaceFolder}\\build",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb.exe",
+      "externalConsole": true,
+      "preLaunchTask": "Compilar pr2b"
+    },
+    {
+      "name": "Ejecutar el pr2b.exe ya compilado por CLion",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}\\cmake-build-debug\\pr2b.exe",
+      "cwd": "${workspaceFolder}\\cmake-build-debug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb.exe",
+      "externalConsole": true
+    }
+  ]
+}
